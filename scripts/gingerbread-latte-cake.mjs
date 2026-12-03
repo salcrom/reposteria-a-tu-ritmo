@@ -10,14 +10,14 @@ export default {
   "migration": "complete",
   "status": "pendiente de prueba",
   "emoji": "🍰",
-  "desc": "Bizcocho de melaza y especias, bañado con café y leche, con cobertura de queso crema al espresso.",
+  "desc": "Bizcocho de miel de caña y especias, bañado con café y leche, con cobertura de queso crema al espresso.",
   "source": "https://inbloombakery.com/gingerbread-latte-cake/",
   "author": "Ginny Dyer · In Bloom Bakery",
   "origin": "In Bloom Bakery",
   "ingredientGroups": [
     { "title": "Bizcocho especiado", "start": 0 },
-    { "title": "Baño de café y leche", "start": 16 },
-    { "title": "Cobertura de queso crema al espresso", "start": 22 }
+    { "title": "Baño de café y leche", "start": 17 },
+    { "title": "Cobertura de queso crema al espresso", "start": 23 }
   ],
   "ingredients": [
     [
@@ -88,7 +88,7 @@ export default {
     [
       170,
       "g",
-      "melaza sin sulfitos añadidos"
+      "miel de caña (sustituye a la melaza)"
     ],
     [
       1,
@@ -97,8 +97,13 @@ export default {
     ],
     [
       180,
-      "g",
-      "buttermilk"
+      "ml",
+      "leche entera para sustituir el buttermilk"
+    ],
+    [
+      2.25,
+      "cdta",
+      "zumo de limón o vinagre blanco para la leche del bizcocho"
     ],
     [
       60,
@@ -192,7 +197,7 @@ export default {
     ],
     [
       "Mezclar",
-      "Une los secos del bizcocho. Bate la mantequilla blanda con ambos azúcares, incorpora huevos, melaza y vainilla, y mezcla brevemente con los secos y el buttermilk."
+      "Mezcla {{ingredient:15}} de leche entera con {{ingredient:16}} de zumo de limón o vinagre blanco. Déjala reposar 5–10 minutos y úsala aunque se vea algo cortada. Une los secos del bizcocho. Bate la mantequilla blanda con ambos azúcares e incorpora los huevos, {{ingredient:13}} de miel de caña y la vainilla. Mezcla brevemente con los secos y la leche acidificada."
     ],
     [
       "Hornear",

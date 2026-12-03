@@ -1,6 +1,7 @@
 import {mkdir, writeFile} from "node:fs/promises";
 import {fileURLToPath, pathToFileURL} from "node:url";
 import path from "node:path";
+import gingerbreadLatteCake from "./gingerbread-latte-cake.mjs";
 
 const here=path.dirname(fileURLToPath(import.meta.url));
 const root=path.resolve(here,"..");
@@ -181,7 +182,7 @@ const cheesecakes = [
   note:note+" Receta propia pendiente de prueba en cocina."
 }));
 
-const recipes=[...cheesecakes,...pending,...migrated,...provisional].filter(r=>r.id!=="bunuelos-nata");
+const recipes=[gingerbreadLatteCake,...cheesecakes,...pending,...migrated,...provisional].filter(r=>r.id!=="bunuelos-nata");
 await mkdir(path.join(root,"dist"),{recursive:true});
 await writeFile(path.join(root,"dist/recipes.js"),`export const RECIPES=${JSON.stringify(recipes,null,2)};\n`);
-console.log(`Generadas ${recipes.length} fichas: ${pending.length + cheesecakes.length} nuevas, ${migrated.length} migradas y ${provisional.length} provisionales.`);
+console.log(`Generadas ${recipes.length} fichas: ${1 + pending.length + cheesecakes.length} nuevas, ${migrated.length} migradas y ${provisional.length} provisionales.`);

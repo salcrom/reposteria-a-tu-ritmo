@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {RECIPES} from "../dist/recipes.js";
 
-test("el catálogo reúne las colecciones sin duplicados",()=>{assert.equal(RECIPES.length,50);assert.equal(new Set(RECIPES.map(r=>r.id)).size,50);assert.equal(RECIPES.some(r=>r.id==="bunuelos-nata"),false)});
+test("el catálogo reúne las colecciones sin duplicados",()=>{assert.equal(RECIPES.length,51);assert.equal(new Set(RECIPES.map(r=>r.id)).size,51);assert.equal(RECIPES.some(r=>r.id==="bunuelos-nata"),false)});
 test("incluye las diez publicaciones pendientes",()=>{const ids=["yule-kinder","postre-recetasconsabor","coleccion-cinco-masas","coleccion-ocho-pasteles","postre-frio-chocolate","abuela-enrollada","kanelbullar","pancakes-chocolate","crepes-tiramisu","crema-pastelera"];for(const id of ids)assert.ok(RECIPES.find(r=>r.id===id),`falta ${id}`)});
 test("la tarta fría de ColaCao conserva cantidades, proceso y procedencia",()=>{const r=RECIPES.find(x=>x.id==="postre-recetasconsabor");assert.equal(r.title,"Tarta fría de galletas María y ColaCao");assert.equal(r.base,6);assert.equal(r.ingredients.length,7);assert.match(r.steps.flat().join(" "),/No dejes que hierva/);assert.match(r.source,/DfdXZDjqG9L/);assert.equal(r.migration,"complete")});
 test("las fichas completas tienen recorrido y procedencia",()=>{for(const r of RECIPES.filter(x=>x.migration==="complete")){assert.ok(r.ingredients.length>=5,`${r.id} sin ingredientes`);assert.ok(r.steps.length>=4,`${r.id} sin pasos`);assert.ok(r.source || r.origin==="Receta propia",`${r.id} sin fuente`);assert.ok(r.note,`${r.id} sin nota`)}});

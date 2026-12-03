@@ -15,6 +15,20 @@ export const RECIPES=[
     "source": "https://inbloombakery.com/gingerbread-latte-cake/",
     "author": "Ginny Dyer · In Bloom Bakery",
     "origin": "In Bloom Bakery",
+    "ingredientGroups": [
+      {
+        "title": "Bizcocho especiado",
+        "start": 0
+      },
+      {
+        "title": "Baño de café y leche",
+        "start": 16
+      },
+      {
+        "title": "Cobertura de queso crema al espresso",
+        "start": 22
+      }
+    ],
     "ingredients": [
       [
         281,
@@ -39,7 +53,7 @@ export const RECIPES=[
       [
         0.5,
         "cdta",
-        "pimienta de Jamaica"
+        "mezcla de canela, nuez moscada y clavo para el bizcocho"
       ],
       [
         0.25,
@@ -169,7 +183,7 @@ export const RECIPES=[
       [
         0.125,
         "cdta",
-        "pimienta de Jamaica para la cobertura"
+        "mezcla de canela, nuez moscada y clavo para la cobertura"
       ],
       [
         1,
@@ -178,6 +192,10 @@ export const RECIPES=[
       ]
     ],
     "steps": [
+      [
+        "Preparar la mezcla de especias",
+        "Mezcla 2 partes de canela con 2 de nuez moscada y 1 de clavo molido. Mide de esa mezcla las cantidades indicadas para el bizcocho y la cobertura. Las demás especias de la lista se añaden por separado."
+      ],
       [
         "Preparar",
         "Calienta el horno a 175 °C. Forra un molde metálico cuadrado de unos 23 cm para 16 raciones. Si ajustas las cantidades, elige un molde de superficie proporcional para mantener el grosor."

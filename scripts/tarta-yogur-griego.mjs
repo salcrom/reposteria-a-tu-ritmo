@@ -5,6 +5,7 @@ export default {
   "method": "horno",
   "difficulty": "fácil",
   "base": 6,
+  "roundMoldCm": 16,
   "time": "35–45 min de horno + 3 h de frío",
   "priority": "new",
   "migration": "complete",
@@ -42,7 +43,7 @@ export default {
   "steps": [
     [
       "Preparar el horno y el molde",
-      "Precalienta a 170 °C con calor arriba y abajo. Forra un molde redondo de 16 cm para 6 raciones. Si ajustas las cantidades, elige un molde de superficie proporcional para mantener el grosor."
+      "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} raciones, forra un molde redondo de unos {{roundMoldCm}} cm de diámetro para mantener un grosor parecido."
     ],
     [
       "Mezclar la masa",

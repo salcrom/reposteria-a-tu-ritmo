@@ -1,4 +1,4 @@
-import {RECIPES} from "./recipes.js?v=8";
+import {RECIPES} from "./recipes.js?v=9";
 
 const $=s=>document.querySelector(s);
 const state={filter:"all",query:"",selected:null,servings:0};
@@ -16,7 +16,7 @@ function filtered(){return RECIPES.filter(r=>{
 function renderCards(){const list=filtered();$("#visibleCount").textContent=list.length;$("#summaryText").textContent=list.length===1?" receta coincide":" recetas coinciden";$("#recipes").innerHTML=list.map(r=>`<button class="card" data-id="${r.id}"><span class="status ${r.migration}">${r.migration==="complete"?"Ficha detallada":r.migration==="review"?"Faltan datos":"Acceso provisional"}</span><span class="emoji">${r.emoji||"🍮"}</span><span class="type">${categoryLabel[r.category]||r.category} · ${r.method}</span><strong>${r.title}</strong><span class="desc">${clean(r.desc)}</span><span class="meta"><i>${r.difficulty}</i><i>${r.time}</i></span></button>`).join("")||`<p class="empty">No hay recetas con esos filtros.</p>`;document.querySelectorAll(".card").forEach(b=>b.onclick=()=>openRecipe(b.dataset.id));}
 
 function scaledIngredient(i,r){const [amount,unit,name]=i;if(typeof amount!=="number"||!r.base||!state.servings)return `${amount} ${unit||""} ${name}`.trim();return `${fmt(amount*state.servings/r.base,unit==="cdta"?3:1)} ${unit||""} ${name}`.trim()}
-function stepText(text,r){return String(text).replace(/\{\{servings\}\}/g,String(state.servings)).replace(/\{\{ingredient:(\d+)\}\}/g,(_,n)=>scaledIngredient(r.ingredients[Number(n)],r).split(" ").slice(0,2).join(" "))}
+function stepText(text,r){return String(text).replace(/\{\{servings\}\}/g,String(state.servings)).replace(/\{\{roundMoldCm\}\}/g,()=>String(Math.round(r.roundMoldCm*Math.sqrt(state.servings/r.base)))).replace(/\{\{ingredient:(\d+)\}\}/g,(_,n)=>scaledIngredient(r.ingredients[Number(n)],r).split(" ").slice(0,2).join(" "))}
 
 let lastFocus=null;
 function closeRecipe(){const detail=$("#detail");detail.hidden=true;detail.innerHTML="";document.body.classList.remove("modal-open");state.selected=null;history.replaceState(null,"",location.pathname+location.search);lastFocus?.focus();lastFocus=null;}
@@ -34,4 +34,28 @@ function changeServings(delta){const r=RECIPES.find(x=>x.id===state.selected);st
 $("#search").oninput=e=>{state.query=e.target.value;renderCards()};$("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;state.filter=b.dataset.filter;document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("active",x===b));renderCards()};document.addEventListener("keydown",e=>{if(e.key==="Escape"&&state.selected)closeRecipe()});
 $("#total").textContent=RECIPES.length;renderCards();
 const requested=location.hash.match(/^#receta=(.+)$/)?.[1];if(requested)openRecipe(requested);
-if("serviceWorker" in navigator){navigator.serviceWorker.register("./service-worker.js");let waiting;navigator.serviceWorker.addEventListener("controllerchange",()=>location.reload());navigator.serviceWorker.ready.then(reg=>{if(reg.waiting){waiting=reg.waiting;$("#update").hidden=false}reg.addEventListener("updatefound",()=>{const worker=reg.installing;worker?.addEventListener("statechange",()=>{if(worker.state==="installed"&&navigator.serviceWorker.controller){waiting=worker;$("#update").hidden=false}})})});$("#update").onclick=()=>waiting?.postMessage({type:"SKIP_WAITING"})}
+if ("serviceWorker" in navigator) {
+  const serviceWorker=navigator.serviceWorker;
+  const updateButton=$("#update");
+  let reloadOnUpdate=Boolean(serviceWorker.controller);
+  serviceWorker.addEventListener("controllerchange",()=>{
+    if(reloadOnUpdate) location.reload();
+    reloadOnUpdate=true;
+  });
+  serviceWorker.register("./service-worker.js",{updateViaCache:"none"}).then(registration=>{
+    const showWaiting=()=>{updateButton.hidden=!registration.waiting};
+    const trackInstallation=()=>{
+      registration.installing?.addEventListener("statechange",showWaiting);
+      showWaiting();
+    };
+    const checkForUpdate=()=>registration.update().then(showWaiting).catch(()=>{});
+    registration.addEventListener("updatefound",trackInstallation);
+    trackInstallation();
+    updateButton.onclick=()=>registration.waiting?.postMessage({type:"SKIP_WAITING"});
+    window.addEventListener("pageshow",checkForUpdate);
+    document.addEventListener("visibilitychange",()=>{
+      if(document.visibilityState==="visible") checkForUpdate();
+    });
+    checkForUpdate();
+  }).catch(()=>{});
+}

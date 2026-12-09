@@ -1,4 +1,4 @@
-import {RECIPES} from "./recipes.js?v=7";
+import {RECIPES} from "./recipes.js?v=8";
 
 const $=s=>document.querySelector(s);
 const state={filter:"all",query:"",selected:null,servings:0};

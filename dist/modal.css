@@ -4,3 +4,7 @@ body.modal-open{overflow:hidden}
 .modal-panel .close{position:sticky;top:12px;z-index:2;float:right;width:46px;height:46px;margin:14px;border-radius:50%;background:#fff;color:var(--ink);box-shadow:0 4px 16px rgba(30,20,18,.2);cursor:pointer}
 .modal-panel .detail-head{clear:both;margin-top:-74px;padding-top:78px}
 @media(max-width:520px){.detail{padding:0}.modal-panel{min-height:100%;border-radius:0}.modal-panel .detail-head{padding-top:82px}.modal-panel .close{top:8px;margin:10px}}
+
+.pancake-selector{display:grid;gap:.45rem;max-width:22rem;margin:1rem 0 .4rem;font-weight:700}
+.pancake-selector select{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid #9c8a83;border-radius:10px;background:white;color:#392a24}
+#variant-info{margin:0 0 1rem}

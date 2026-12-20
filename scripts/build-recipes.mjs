@@ -4,6 +4,8 @@ import path from "node:path";
 import tartaYogurGriego from "./tarta-yogur-griego.mjs";
 import gingerbreadLatteCake from "./gingerbread-latte-cake.mjs";
 
+import pancakesTresGrosores from "./pancakes-tres-grosores.mjs";
+
 const here=path.dirname(fileURLToPath(import.meta.url));
 const root=path.resolve(here,"..");
 const atlasRoot=path.resolve(root,"..");
@@ -183,7 +185,7 @@ const cheesecakes = [
   note:note+" Receta propia pendiente de prueba en cocina."
 }));
 
-const newRecipes=[tartaYogurGriego,gingerbreadLatteCake,...cheesecakes,...pending];
+const newRecipes=[pancakesTresGrosores,tartaYogurGriego,gingerbreadLatteCake,...cheesecakes,...pending];
 const recipes=[...newRecipes,...migrated,...provisional].filter(r=>r.id!=="bunuelos-nata");
 await mkdir(path.join(root,"dist"),{recursive:true});
 await writeFile(path.join(root,"dist/recipes.js"),`export const RECIPES=${JSON.stringify(recipes,null,2)};\n`);

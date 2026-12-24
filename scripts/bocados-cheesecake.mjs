@@ -52,10 +52,13 @@ const yogurtCookingSteps = [
 ["Enfriar y cortar","Deja el molde 20 minutos dentro del horno apagado con la puerta entreabierta. Sácalo, deja que pierda el calor y refrigéralo toda la noche. Desmolda en frío y corta en {{servings}} bocados. Limpia el cuchillo entre cortes y mantén los bocados fríos hasta bañarlos en chocolate."]
 ];
 yogurtBites.steps.splice(2,2,...yogurtCookingSteps);
-yogurtBites.steps[4] = [
-  "Bañar en chocolate",
-  "Corta los bocados después de refrigerar la tarta toda la noche. Si al levantarlos se deforman o se desmenuzan, ponlos separados sobre papel de horno en el congelador 20–30 minutos, solo para que se afirmen por fuera. Si conservan bien la forma, báñalos directamente fríos. Funde {{ingredient:7}} de chocolate en tandas de 15 segundos, removiendo entre cada tanda. Úsalo fluido y templado en un cuenco pequeño y hondo. Apoya cada bocado en un tenedor con la base de galleta abajo. Si es delicado, cúbrelo con una cucharita en vez de sumergirlo. Escurre el exceso para dejar una capa fina y deslízalo sobre papel de horno con otro tenedor. Refrigera hasta que la cobertura esté firme. Para un acabado más crujiente, templa el chocolate según las instrucciones del envase y comprueba que los bocados estén secos por fuera antes de bañarlos."
+const coatingSteps = [
+  ["Preparar los bocados","Corta la tarta tras una noche en la nevera. Si los bocados se deforman al levantarlos, ponlos separados en el congelador 20–30 minutos para que se afirmen. Si mantienen la forma, báñalos directamente fríos. Comprueba que estén secos por fuera."],
+  ["Fundir el chocolate","Con un cuenco y utensilios secos, funde {{ingredient:7}} de chocolate negro en el microondas en tandas de 15 segundos, removiendo entre cada tanda. Usa un termómetro y calienta hasta 45–50 °C. Si el envase indica una curva propia, sigue esa."],
+  ["Enfriar y volver a calentar","Remueve mientras baja a 27 °C. Puedes apoyar el cuenco en otro con agua fresca, evitando salpicaduras. Seca el exterior del cuenco y recalienta en pulsos de 3–5 segundos, removiendo y midiendo cada vez, hasta 31–32 °C. Baña los bocados a esa temperatura."],
+  ["Bañar y dejar endurecer","Apoya cada bocado en un tenedor con la base de galleta abajo. Si es delicado, cúbrelo con una cucharita. Escurre el exceso para dejar una capa fina y deslízalo sobre papel de horno con otro tenedor. Refrigera hasta que la cobertura esté firme."]
 ];
+yogurtBites.steps.splice(4,1,...coatingSteps);
 const creamIngredients = yogurtBites.ingredients.map((ingredient,index)=>
   index===2 ? [345,"g",ingredient[2]] : ingredient
 );
@@ -80,7 +83,7 @@ yogurtBites.variants = [
       yogurtBites.steps[0],
       ["Preparar el relleno",yogurtBites.steps[1][1].replace("de yogur con","de yogur con {{ingredient:7}} de nata líquida,")],
       ...yogurtCookingSteps,
-      ["Bañar en chocolate",yogurtBites.steps[4][1].replace("{{ingredient:7}}","{{ingredient:8}}")]
+      ...coatingSteps.map(([title,body])=>[title,body.replace("{{ingredient:7}}","{{ingredient:8}}")])
     ]
   }
 ];

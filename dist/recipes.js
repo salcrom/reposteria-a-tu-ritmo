@@ -120,7 +120,7 @@ export const RECIPES=[
     "source": "https://www.instagram.com/p/Df-WJbjxUEU/",
     "photo": {
       "src": "bocados-cheesecake.jpg",
-      "alt": "Bocados cuadrados bañados en chocolate negro, con relleno de queso y base de galleta visibles en el corte.",
+      "alt": "Bocados bañados en chocolate negro con relleno claro y base de galleta.",
       "caption": "Imagen ilustrativa generada a partir de la receta."
     },
     "ingredientGroups": [
@@ -134,12 +134,12 @@ export const RECIPES=[
       },
       {
         "title": "Baño de chocolate",
-        "start": 8
+        "start": 7
       }
     ],
     "id": "bocados-cheesecake-yogur-chocolate",
-    "title": "Bocados de tarta de queso y yogur griego al chocolate",
-    "desc": "Bocados de queso y yogur griego con base de galleta y cobertura crujiente.",
+    "title": "Bocados de yogur griego al chocolate sin queso crema",
+    "desc": "Bocados de yogur griego con base de galleta y cobertura crujiente.",
     "ingredients": [
       [
         120,
@@ -154,12 +154,7 @@ export const RECIPES=[
       [
         600,
         "g",
-        "queso crema"
-      ],
-      [
-        200,
-        "g",
-        "yogur griego natural sin azúcar, normal o ligero"
+        "yogur griego natural sin azúcar, normal o ligero (peso escurrido)"
       ],
       [
         3,
@@ -167,12 +162,12 @@ export const RECIPES=[
         "huevos M"
       ],
       [
-        150,
+        100,
         "g",
         "azúcar"
       ],
       [
-        25,
+        30,
         "g",
         "maicena"
       ],
@@ -194,7 +189,7 @@ export const RECIPES=[
       ],
       [
         "Preparar el relleno",
-        "Mezcla {{ingredient:2}} de queso crema con {{ingredient:5}} de azúcar y {{ingredient:7}} de vainilla. Añade los huevos ({{ingredient:4}}), {{ingredient:6}} de maicena y {{ingredient:3}} de yogur griego. Remueve solo hasta integrar. Si la cantidad de huevo es fraccionaria, bate un huevo aparte y mide la parte necesaria."
+        "Si el yogur es ligero o suelta suero, escúrrelo en la nevera y pésalo después. Mezcla {{ingredient:2}} de yogur con {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
       ],
       [
         "Hornear",
@@ -206,10 +201,10 @@ export const RECIPES=[
       ],
       [
         "Bañar en chocolate",
-        "Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+        "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
       ]
     ],
-    "note": "Adaptación del reel. Usa yogur natural sin azúcar, normal o ligero. Si el ligero suelta suero, escúrrelo y pésalo después. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+    "note": "Adaptación del reel con relleno de yogur y huevo. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
   },
   {
     "id": "pancakes-tres-grosores",

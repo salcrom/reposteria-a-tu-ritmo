@@ -16,28 +16,31 @@ const common = {
 };
 
 function makeBites(withYogurt) {
-  const dairy = withYogurt ? "yogur griego" : "nata";
+  const filling = withYogurt
+    ? [[600,"g","yogur griego natural sin azúcar, normal o ligero (peso escurrido)"],[3,"ud","huevos M"],[100,"g","azúcar"],[30,"g","maicena"],[1,"cdta","vainilla"]]
+    : [[600,"g","queso crema"],[200,"ml","nata para montar (35 % de materia grasa)"],[3,"ud","huevos M"],[150,"g","azúcar"],[20,"g","maicena"],[1,"cdta","vainilla"]];
+  const chocolateIndex = 2 + filling.length;
   return {
     ...common,
+    ingredientGroups:common.ingredientGroups.map(group=>group.start===8 ? {...group,start:chocolateIndex} : group),
+    photo:withYogurt ? {...common.photo,alt:"Bocados bañados en chocolate negro con relleno claro y base de galleta."} : common.photo,
     id:withYogurt ? "bocados-cheesecake-yogur-chocolate" : "bocados-cheesecake-chocolate",
-    title:withYogurt ? "Bocados de tarta de queso y yogur griego al chocolate" : "Bocados de tarta de queso al chocolate",
-    desc:withYogurt ? "Bocados de queso y yogur griego con base de galleta y cobertura crujiente." : "Cuadraditos de cheesecake horneada con base de galleta y baño de chocolate negro.",
+    title:withYogurt ? "Bocados de yogur griego al chocolate sin queso crema" : "Bocados de tarta de queso al chocolate",
+    desc:withYogurt ? "Bocados de yogur griego con base de galleta y cobertura crujiente." : "Cuadraditos de cheesecake horneada con base de galleta y baño de chocolate negro.",
     ingredients:[
       [120,"g","galletas María o digestive"],[70,"g","mantequilla fundida"],
-      [600,"g","queso crema"],
-      [200,withYogurt?"g":"ml",withYogurt?"yogur griego natural sin azúcar, normal o ligero":"nata para montar (35 % de materia grasa)"],
-      [3,"ud","huevos M"],[150,"g","azúcar"],[withYogurt?25:20,"g","maicena"],[1,"cdta","vainilla"],
+      ...filling,
       [400,"g","chocolate negro de repostería para bañar"]
     ],
     steps:[
       ["Preparar el molde y la base","Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."],
-      ["Preparar el relleno",`Mezcla {{ingredient:2}} de queso crema con {{ingredient:5}} de azúcar y {{ingredient:7}} de vainilla. Añade los huevos ({{ingredient:4}}), {{ingredient:6}} de maicena y {{ingredient:3}} de ${dairy}. Remueve solo hasta integrar. Si la cantidad de huevo es fraccionaria, bate un huevo aparte y mide la parte necesaria.`],
+      ["Preparar el relleno",withYogurt ? "Si el yogur es ligero o suelta suero, escúrrelo en la nevera y pésalo después. Mezcla {{ingredient:2}} de yogur con {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada." : `Mezcla {{ingredient:2}} de queso crema con {{ingredient:5}} de azúcar y {{ingredient:7}} de vainilla. Añade los huevos ({{ingredient:4}}), {{ingredient:6}} de maicena y {{ingredient:3}} de nata. Remueve solo hasta integrar. Si la cantidad de huevo es fraccionaria, bate un huevo aparte y mide la parte necesaria.`],
       ["Hornear","Vierte el relleno sobre la base y hornea unos 40 minutos con el grosor de referencia. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."],
       ["Enfriar y cortar","Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."],
-      ["Bañar en chocolate","Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."]
+      ["Bañar en chocolate",`Funde {{ingredient:${chocolateIndex}}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca.`]
     ],
     note:withYogurt
-      ? "Adaptación del reel. Usa yogur natural sin azúcar, normal o ligero. Si el ligero suelta suero, escúrrelo y pésalo después. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+      ? "Adaptación del reel con relleno de yogur y huevo. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
       : "Cantidades y molde de referencia del reel. El chocolate es la cantidad para bañar, por lo que puede sobrar. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
   };
 }

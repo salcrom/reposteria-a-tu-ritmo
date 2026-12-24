@@ -41,9 +41,38 @@ function makeBites(withYogurt) {
       ["Bañar en chocolate",`Funde {{ingredient:${chocolateIndex}}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca.`]
     ],
     note:withYogurt
-      ? "La tanda de 10 bocados usa tres yogures griegos ligeros de 125 g. El relleno lleva yogur y huevo, sin queso crema ni nata. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+      ? "Ambas variantes se preparan sin queso crema. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
       : "Cantidades y molde de referencia del reel. El chocolate es la cantidad para bañar, por lo que puede sobrar. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
   };
 }
 
-export default [makeBites(false),makeBites(true)];
+const yogurtBites = makeBites(true);
+const creamIngredients = yogurtBites.ingredients.map((ingredient,index)=>
+  index===2 ? [345,"g",ingredient[2]] : ingredient
+);
+creamIngredients.splice(7,0,[30,"g","nata líquida para montar, sin montar"]);
+
+yogurtBites.variantLabel = "Relleno";
+yogurtBites.variants = [
+  {
+    title:"Sin nata",
+    desc:"Tres yogures de 125 g para la tanda de 10 bocados.",
+    time:yogurtBites.time,
+    ingredients:yogurtBites.ingredients,
+    steps:yogurtBites.steps
+  },
+  {
+    title:"Con nata",
+    desc:"Para 10 bocados, sustituye 30 g de yogur por 30 g de nata. Mantén 2 huevos M y 20 g de maicena.",
+    time:yogurtBites.time,
+    ingredients:creamIngredients,
+    ingredientGroups:yogurtBites.ingredientGroups.map(group=>group.start===7 ? {...group,start:8} : group),
+    steps:yogurtBites.steps.map(([title,body],index)=>[
+      title,
+      index===1 ? body.replace("de yogur con","de yogur con {{ingredient:7}} de nata líquida,")
+        : index===4 ? body.replace("{{ingredient:7}}","{{ingredient:8}}") : body
+    ])
+  }
+];
+
+export default [makeBites(false),yogurtBites];

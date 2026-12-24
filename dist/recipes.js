@@ -204,7 +204,167 @@ export const RECIPES=[
         "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
       ]
     ],
-    "note": "La tanda de 10 bocados usa tres yogures griegos ligeros de 125 g. El relleno lleva yogur y huevo, sin queso crema ni nata. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+    "note": "Ambas variantes se preparan sin queso crema. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina.",
+    "variantLabel": "Relleno",
+    "variants": [
+      {
+        "title": "Sin nata",
+        "desc": "Tres yogures de 125 g para la tanda de 10 bocados.",
+        "time": "Comprobar desde 30 min + una noche de frío",
+        "ingredients": [
+          [
+            75,
+            "g",
+            "galletas María o digestive"
+          ],
+          [
+            44,
+            "g",
+            "mantequilla fundida"
+          ],
+          [
+            375,
+            "g",
+            "yogur griego ligero natural sin azúcar"
+          ],
+          [
+            2,
+            "ud",
+            "huevos M"
+          ],
+          [
+            60,
+            "g",
+            "azúcar"
+          ],
+          [
+            20,
+            "g",
+            "maicena"
+          ],
+          [
+            0.5,
+            "cdta",
+            "vainilla (opcional)"
+          ],
+          [
+            250,
+            "g",
+            "chocolate negro de repostería para bañar"
+          ]
+        ],
+        "steps": [
+          [
+            "Preparar el molde y la base",
+            "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Para la tanda de tres yogures también sirve un molde redondo de 18 cm. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
+          ],
+          [
+            "Preparar el relleno",
+            "Si ves suero separado al abrir los vasitos, retíralo antes de mezclar. Mezcla {{ingredient:2}} de yogur con {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
+          ],
+          [
+            "Hornear",
+            "Vierte el relleno sobre la base y empieza a comprobar a los 30 minutos. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+          ],
+          [
+            "Enfriar y cortar",
+            "Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."
+          ],
+          [
+            "Bañar en chocolate",
+            "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+          ]
+        ]
+      },
+      {
+        "title": "Con nata",
+        "desc": "Para 10 bocados, sustituye 30 g de yogur por 30 g de nata. Mantén 2 huevos M y 20 g de maicena.",
+        "time": "Comprobar desde 30 min + una noche de frío",
+        "ingredients": [
+          [
+            75,
+            "g",
+            "galletas María o digestive"
+          ],
+          [
+            44,
+            "g",
+            "mantequilla fundida"
+          ],
+          [
+            345,
+            "g",
+            "yogur griego ligero natural sin azúcar"
+          ],
+          [
+            2,
+            "ud",
+            "huevos M"
+          ],
+          [
+            60,
+            "g",
+            "azúcar"
+          ],
+          [
+            20,
+            "g",
+            "maicena"
+          ],
+          [
+            0.5,
+            "cdta",
+            "vainilla (opcional)"
+          ],
+          [
+            30,
+            "g",
+            "nata líquida para montar, sin montar"
+          ],
+          [
+            250,
+            "g",
+            "chocolate negro de repostería para bañar"
+          ]
+        ],
+        "ingredientGroups": [
+          {
+            "title": "Base de galleta",
+            "start": 0
+          },
+          {
+            "title": "Relleno",
+            "start": 2
+          },
+          {
+            "title": "Baño de chocolate",
+            "start": 8
+          }
+        ],
+        "steps": [
+          [
+            "Preparar el molde y la base",
+            "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Para la tanda de tres yogures también sirve un molde redondo de 18 cm. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
+          ],
+          [
+            "Preparar el relleno",
+            "Si ves suero separado al abrir los vasitos, retíralo antes de mezclar. Mezcla {{ingredient:2}} de yogur con {{ingredient:7}} de nata líquida, {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
+          ],
+          [
+            "Hornear",
+            "Vierte el relleno sobre la base y empieza a comprobar a los 30 minutos. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+          ],
+          [
+            "Enfriar y cortar",
+            "Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."
+          ],
+          [
+            "Bañar en chocolate",
+            "Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+          ]
+        ]
+      }
+    ]
   },
   {
     "id": "pancakes-tres-grosores",

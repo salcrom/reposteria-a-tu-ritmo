@@ -12,6 +12,11 @@ export const RECIPES=[
     "origin": "Instagram",
     "emoji": "🍫",
     "source": "https://www.instagram.com/p/Df-WJbjxUEU/",
+    "photo": {
+      "src": "bocados-cheesecake.jpg",
+      "alt": "Bocados cuadrados bañados en chocolate negro, con relleno de queso y base de galleta visibles en el corte.",
+      "caption": "Imagen ilustrativa generada a partir de la receta."
+    },
     "ingredientGroups": [
       {
         "title": "Base de galleta",
@@ -113,6 +118,11 @@ export const RECIPES=[
     "origin": "Instagram",
     "emoji": "🍫",
     "source": "https://www.instagram.com/p/Df-WJbjxUEU/",
+    "photo": {
+      "src": "bocados-cheesecake.jpg",
+      "alt": "Bocados cuadrados bañados en chocolate negro, con relleno de queso y base de galleta visibles en el corte.",
+      "caption": "Imagen ilustrativa generada a partir de la receta."
+    },
     "ingredientGroups": [
       {
         "title": "Base de galleta",

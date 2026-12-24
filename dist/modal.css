@@ -8,3 +8,6 @@ body.modal-open{overflow:hidden}
 .pancake-selector{display:grid;gap:.45rem;max-width:22rem;margin:1rem 0 .4rem;font-weight:700}
 .pancake-selector select{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid #9c8a83;border-radius:10px;background:white;color:#392a24}
 #variant-info{margin:0 0 1rem}
+.recipe-photo{margin:1rem auto;width:calc(100% - 2rem);max-width:440px}
+.recipe-photo img{display:block;width:100%;height:auto;border-radius:16px}
+.recipe-photo figcaption{font-size:.875rem;margin-top:.4rem}

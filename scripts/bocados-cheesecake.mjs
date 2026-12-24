@@ -3,6 +3,11 @@ const common = {
   time:"40 min de horno + una noche de frío", priority:"new", migration:"complete",
   status:"pendiente de prueba", origin:"Instagram", emoji:"🍫",
   source:"https://www.instagram.com/p/Df-WJbjxUEU/",
+  photo:{
+    src:"bocados-cheesecake.jpg",
+    alt:"Bocados cuadrados bañados en chocolate negro, con relleno de queso y base de galleta visibles en el corte.",
+    caption:"Imagen ilustrativa generada a partir de la receta."
+  },
   ingredientGroups:[
     {title:"Base de galleta",start:0},
     {title:"Relleno",start:2},

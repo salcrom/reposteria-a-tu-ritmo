@@ -351,12 +351,12 @@ export const RECIPES=[
             "Si ves suero separado al abrir los vasitos, retíralo antes de mezclar. Mezcla {{ingredient:2}} de yogur con {{ingredient:7}} de nata líquida, {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
           ],
           [
-            "Hornear",
-            "Vierte el relleno sobre la base y empieza a comprobar a los 30 minutos. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+            "Hornear y comprobar el cuajado",
+            "Vierte el relleno sobre la base y pon el molde en la rejilla central a 170 °C, con calor arriba y abajo. Para el grosor de referencia, empieza a comprobar a los 30 minutos. Mueve suavemente el molde: los bordes deben estar firmes y solo el centro debe temblar un poco, como un flan. Si ves ondas líquidas, hornea 3–5 minutos más y vuelve a comprobar. Apaga el horno cuando el centro aún tiemble ligeramente."
           ],
           [
             "Enfriar y cortar",
-            "Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."
+            "Deja el molde 20 minutos dentro del horno apagado con la puerta entreabierta. Sácalo, deja que pierda el calor y refrigéralo toda la noche. Desmolda en frío y corta en {{servings}} bocados. Limpia el cuchillo entre cortes y mantén los bocados fríos hasta bañarlos en chocolate."
           ],
           [
             "Bañar en chocolate",

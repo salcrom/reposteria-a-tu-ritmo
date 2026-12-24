@@ -67,11 +67,13 @@ yogurtBites.variants = [
     time:yogurtBites.time,
     ingredients:creamIngredients,
     ingredientGroups:yogurtBites.ingredientGroups.map(group=>group.start===7 ? {...group,start:8} : group),
-    steps:yogurtBites.steps.map(([title,body],index)=>[
-      title,
-      index===1 ? body.replace("de yogur con","de yogur con {{ingredient:7}} de nata líquida,")
-        : index===4 ? body.replace("{{ingredient:7}}","{{ingredient:8}}") : body
-    ])
+    steps:[
+      yogurtBites.steps[0],
+      ["Preparar el relleno",yogurtBites.steps[1][1].replace("de yogur con","de yogur con {{ingredient:7}} de nata líquida,")],
+      ["Hornear y comprobar el cuajado","Vierte el relleno sobre la base y pon el molde en la rejilla central a 170 °C, con calor arriba y abajo. Para el grosor de referencia, empieza a comprobar a los 30 minutos. Mueve suavemente el molde: los bordes deben estar firmes y solo el centro debe temblar un poco, como un flan. Si ves ondas líquidas, hornea 3–5 minutos más y vuelve a comprobar. Apaga el horno cuando el centro aún tiemble ligeramente."],
+      ["Enfriar y cortar","Deja el molde 20 minutos dentro del horno apagado con la puerta entreabierta. Sácalo, deja que pierda el calor y refrigéralo toda la noche. Desmolda en frío y corta en {{servings}} bocados. Limpia el cuchillo entre cortes y mantén los bocados fríos hasta bañarlos en chocolate."],
+      ["Bañar en chocolate",yogurtBites.steps[4][1].replace("{{ingredient:7}}","{{ingredient:8}}")]
+    ]
   }
 ];
 

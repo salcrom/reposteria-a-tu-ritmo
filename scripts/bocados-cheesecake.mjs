@@ -47,6 +47,11 @@ function makeBites(withYogurt) {
 }
 
 const yogurtBites = makeBites(true);
+const yogurtCookingSteps = [
+["Hornear y comprobar el cuajado","Vierte el relleno sobre la base y pon el molde en la rejilla central a 170 °C, con calor arriba y abajo. Para el grosor de referencia, empieza a comprobar a los 30 minutos. Mueve suavemente el molde: los bordes deben estar firmes y solo el centro debe temblar un poco, como un flan. Si ves ondas líquidas, hornea 3–5 minutos más y vuelve a comprobar. Apaga el horno cuando el centro aún tiemble ligeramente."],
+["Enfriar y cortar","Deja el molde 20 minutos dentro del horno apagado con la puerta entreabierta. Sácalo, deja que pierda el calor y refrigéralo toda la noche. Desmolda en frío y corta en {{servings}} bocados. Limpia el cuchillo entre cortes y mantén los bocados fríos hasta bañarlos en chocolate."]
+];
+yogurtBites.steps.splice(2,2,...yogurtCookingSteps);
 const creamIngredients = yogurtBites.ingredients.map((ingredient,index)=>
   index===2 ? [345,"g",ingredient[2]] : ingredient
 );
@@ -70,8 +75,7 @@ yogurtBites.variants = [
     steps:[
       yogurtBites.steps[0],
       ["Preparar el relleno",yogurtBites.steps[1][1].replace("de yogur con","de yogur con {{ingredient:7}} de nata líquida,")],
-      ["Hornear y comprobar el cuajado","Vierte el relleno sobre la base y pon el molde en la rejilla central a 170 °C, con calor arriba y abajo. Para el grosor de referencia, empieza a comprobar a los 30 minutos. Mueve suavemente el molde: los bordes deben estar firmes y solo el centro debe temblar un poco, como un flan. Si ves ondas líquidas, hornea 3–5 minutos más y vuelve a comprobar. Apaga el horno cuando el centro aún tiemble ligeramente."],
-      ["Enfriar y cortar","Deja el molde 20 minutos dentro del horno apagado con la puerta entreabierta. Sácalo, deja que pierda el calor y refrigéralo toda la noche. Desmolda en frío y corta en {{servings}} bocados. Limpia el cuchillo entre cortes y mantén los bocados fríos hasta bañarlos en chocolate."],
+      ...yogurtCookingSteps,
       ["Bañar en chocolate",yogurtBites.steps[4][1].replace("{{ingredient:7}}","{{ingredient:8}}")]
     ]
   }

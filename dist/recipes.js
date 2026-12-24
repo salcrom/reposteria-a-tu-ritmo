@@ -201,7 +201,7 @@ export const RECIPES=[
       ],
       [
         "Bañar en chocolate",
-        "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+        "Corta los bocados después de refrigerar la tarta toda la noche. Si al levantarlos se deforman o se desmenuzan, ponlos separados sobre papel de horno en el congelador 20–30 minutos, solo para que se afirmen por fuera. Si conservan bien la forma, báñalos directamente fríos. Funde {{ingredient:7}} de chocolate en tandas de 15 segundos, removiendo entre cada tanda. Úsalo fluido y templado en un cuenco pequeño y hondo. Apoya cada bocado en un tenedor con la base de galleta abajo. Si es delicado, cúbrelo con una cucharita en vez de sumergirlo. Escurre el exceso para dejar una capa fina y deslízalo sobre papel de horno con otro tenedor. Refrigera hasta que la cobertura esté firme. Para un acabado más crujiente, templa el chocolate según las instrucciones del envase y comprueba que los bocados estén secos por fuera antes de bañarlos."
       ]
     ],
     "note": "Ambas variantes se preparan sin queso crema. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina.",
@@ -272,7 +272,7 @@ export const RECIPES=[
           ],
           [
             "Bañar en chocolate",
-            "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+            "Corta los bocados después de refrigerar la tarta toda la noche. Si al levantarlos se deforman o se desmenuzan, ponlos separados sobre papel de horno en el congelador 20–30 minutos, solo para que se afirmen por fuera. Si conservan bien la forma, báñalos directamente fríos. Funde {{ingredient:7}} de chocolate en tandas de 15 segundos, removiendo entre cada tanda. Úsalo fluido y templado en un cuenco pequeño y hondo. Apoya cada bocado en un tenedor con la base de galleta abajo. Si es delicado, cúbrelo con una cucharita en vez de sumergirlo. Escurre el exceso para dejar una capa fina y deslízalo sobre papel de horno con otro tenedor. Refrigera hasta que la cobertura esté firme. Para un acabado más crujiente, templa el chocolate según las instrucciones del envase y comprueba que los bocados estén secos por fuera antes de bañarlos."
           ]
         ]
       },
@@ -360,7 +360,7 @@ export const RECIPES=[
           ],
           [
             "Bañar en chocolate",
-            "Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+            "Corta los bocados después de refrigerar la tarta toda la noche. Si al levantarlos se deforman o se desmenuzan, ponlos separados sobre papel de horno en el congelador 20–30 minutos, solo para que se afirmen por fuera. Si conservan bien la forma, báñalos directamente fríos. Funde {{ingredient:8}} de chocolate en tandas de 15 segundos, removiendo entre cada tanda. Úsalo fluido y templado en un cuenco pequeño y hondo. Apoya cada bocado en un tenedor con la base de galleta abajo. Si es delicado, cúbrelo con una cucharita en vez de sumergirlo. Escurre el exceso para dejar una capa fina y deslízalo sobre papel de horno con otro tenedor. Refrigera hasta que la cobertura esté firme. Para un acabado más crujiente, templa el chocolate según las instrucciones del envase y comprueba que los bocados estén secos por fuera antes de bañarlos."
           ]
         ]
       }

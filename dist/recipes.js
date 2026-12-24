@@ -109,9 +109,9 @@ export const RECIPES=[
     "category": "tartas",
     "method": "horno",
     "difficulty": "media",
-    "base": 16,
-    "squareMoldCm": 20,
-    "time": "40 min de horno + una noche de frío",
+    "base": 10,
+    "squareMoldCm": 16,
+    "time": "Comprobar desde 30 min + una noche de frío",
     "priority": "new",
     "migration": "complete",
     "status": "pendiente de prueba",
@@ -142,42 +142,42 @@ export const RECIPES=[
     "desc": "Bocados de yogur griego con base de galleta y cobertura crujiente.",
     "ingredients": [
       [
-        120,
+        75,
         "g",
         "galletas María o digestive"
       ],
       [
-        70,
+        44,
         "g",
         "mantequilla fundida"
       ],
       [
-        600,
+        375,
         "g",
-        "yogur griego natural sin azúcar, normal o ligero (peso escurrido)"
+        "yogur griego ligero natural sin azúcar"
       ],
       [
-        3,
+        2,
         "ud",
         "huevos M"
       ],
       [
-        100,
+        60,
         "g",
         "azúcar"
       ],
       [
-        30,
+        20,
         "g",
         "maicena"
       ],
       [
-        1,
+        0.5,
         "cdta",
-        "vainilla"
+        "vainilla (opcional)"
       ],
       [
-        400,
+        250,
         "g",
         "chocolate negro de repostería para bañar"
       ]
@@ -185,15 +185,15 @@ export const RECIPES=[
     "steps": [
       [
         "Preparar el molde y la base",
-        "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
+        "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Para la tanda de tres yogures también sirve un molde redondo de 18 cm. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
       ],
       [
         "Preparar el relleno",
-        "Si el yogur es ligero o suelta suero, escúrrelo en la nevera y pésalo después. Mezcla {{ingredient:2}} de yogur con {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
+        "Si ves suero separado al abrir los vasitos, retíralo antes de mezclar. Mezcla {{ingredient:2}} de yogur con {{ingredient:4}} de azúcar, {{ingredient:5}} de maicena y {{ingredient:6}} de vainilla. Incorpora los huevos ({{ingredient:3}}) sin batir de más. Si necesitas una fracción de huevo, bátelo aparte y mide la parte indicada."
       ],
       [
         "Hornear",
-        "Vierte el relleno sobre la base y hornea unos 40 minutos con el grosor de referencia. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+        "Vierte el relleno sobre la base y empieza a comprobar a los 30 minutos. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
       ],
       [
         "Enfriar y cortar",
@@ -204,7 +204,7 @@ export const RECIPES=[
         "Funde {{ingredient:7}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
       ]
     ],
-    "note": "Adaptación del reel con relleno de yogur y huevo. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+    "note": "La tanda de 10 bocados usa tres yogures griegos ligeros de 125 g. El relleno lleva yogur y huevo, sin queso crema ni nata. La maicena ayuda a que el relleno se pueda cortar en frío. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
   },
   {
     "id": "pancakes-tres-grosores",

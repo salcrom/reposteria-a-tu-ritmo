@@ -1,5 +1,207 @@
 export const RECIPES=[
   {
+    "category": "tartas",
+    "method": "horno",
+    "difficulty": "media",
+    "base": 16,
+    "squareMoldCm": 20,
+    "time": "40 min de horno + una noche de frío",
+    "priority": "new",
+    "migration": "complete",
+    "status": "pendiente de prueba",
+    "origin": "Instagram",
+    "emoji": "🍫",
+    "source": "https://www.instagram.com/p/Df-WJbjxUEU/",
+    "ingredientGroups": [
+      {
+        "title": "Base de galleta",
+        "start": 0
+      },
+      {
+        "title": "Relleno",
+        "start": 2
+      },
+      {
+        "title": "Baño de chocolate",
+        "start": 8
+      }
+    ],
+    "id": "bocados-cheesecake-chocolate",
+    "title": "Bocados de tarta de queso al chocolate",
+    "desc": "Cuadraditos de cheesecake horneada con base de galleta y baño de chocolate negro.",
+    "ingredients": [
+      [
+        120,
+        "g",
+        "galletas María o digestive"
+      ],
+      [
+        70,
+        "g",
+        "mantequilla fundida"
+      ],
+      [
+        600,
+        "g",
+        "queso crema"
+      ],
+      [
+        200,
+        "ml",
+        "nata para montar (35 % de materia grasa)"
+      ],
+      [
+        3,
+        "ud",
+        "huevos M"
+      ],
+      [
+        150,
+        "g",
+        "azúcar"
+      ],
+      [
+        20,
+        "g",
+        "maicena"
+      ],
+      [
+        1,
+        "cdta",
+        "vainilla"
+      ],
+      [
+        400,
+        "g",
+        "chocolate negro de repostería para bañar"
+      ]
+    ],
+    "steps": [
+      [
+        "Preparar el molde y la base",
+        "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
+      ],
+      [
+        "Preparar el relleno",
+        "Mezcla {{ingredient:2}} de queso crema con {{ingredient:5}} de azúcar y {{ingredient:7}} de vainilla. Añade los huevos ({{ingredient:4}}), {{ingredient:6}} de maicena y {{ingredient:3}} de nata. Remueve solo hasta integrar. Si la cantidad de huevo es fraccionaria, bate un huevo aparte y mide la parte necesaria."
+      ],
+      [
+        "Hornear",
+        "Vierte el relleno sobre la base y hornea unos 40 minutos con el grosor de referencia. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+      ],
+      [
+        "Enfriar y cortar",
+        "Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."
+      ],
+      [
+        "Bañar en chocolate",
+        "Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+      ]
+    ],
+    "note": "Cantidades y molde de referencia del reel. El chocolate es la cantidad para bañar, por lo que puede sobrar. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+  },
+  {
+    "category": "tartas",
+    "method": "horno",
+    "difficulty": "media",
+    "base": 16,
+    "squareMoldCm": 20,
+    "time": "40 min de horno + una noche de frío",
+    "priority": "new",
+    "migration": "complete",
+    "status": "pendiente de prueba",
+    "origin": "Instagram",
+    "emoji": "🍫",
+    "source": "https://www.instagram.com/p/Df-WJbjxUEU/",
+    "ingredientGroups": [
+      {
+        "title": "Base de galleta",
+        "start": 0
+      },
+      {
+        "title": "Relleno",
+        "start": 2
+      },
+      {
+        "title": "Baño de chocolate",
+        "start": 8
+      }
+    ],
+    "id": "bocados-cheesecake-yogur-chocolate",
+    "title": "Bocados de tarta de queso y yogur griego al chocolate",
+    "desc": "Bocados de queso y yogur griego con base de galleta y cobertura crujiente.",
+    "ingredients": [
+      [
+        120,
+        "g",
+        "galletas María o digestive"
+      ],
+      [
+        70,
+        "g",
+        "mantequilla fundida"
+      ],
+      [
+        600,
+        "g",
+        "queso crema"
+      ],
+      [
+        200,
+        "g",
+        "yogur griego natural sin azúcar, normal o ligero"
+      ],
+      [
+        3,
+        "ud",
+        "huevos M"
+      ],
+      [
+        150,
+        "g",
+        "azúcar"
+      ],
+      [
+        25,
+        "g",
+        "maicena"
+      ],
+      [
+        1,
+        "cdta",
+        "vainilla"
+      ],
+      [
+        400,
+        "g",
+        "chocolate negro de repostería para bañar"
+      ]
+    ],
+    "steps": [
+      [
+        "Preparar el molde y la base",
+        "Precalienta a 170 °C con calor arriba y abajo. Para {{servings}} bocados, forra un molde cuadrado de unos {{squareMoldCm}} cm de lado. Mezcla {{ingredient:0}} de galletas trituradas con {{ingredient:1}} de mantequilla, compacta en el fondo y refrigera."
+      ],
+      [
+        "Preparar el relleno",
+        "Mezcla {{ingredient:2}} de queso crema con {{ingredient:5}} de azúcar y {{ingredient:7}} de vainilla. Añade los huevos ({{ingredient:4}}), {{ingredient:6}} de maicena y {{ingredient:3}} de yogur griego. Remueve solo hasta integrar. Si la cantidad de huevo es fraccionaria, bate un huevo aparte y mide la parte necesaria."
+      ],
+      [
+        "Hornear",
+        "Vierte el relleno sobre la base y hornea unos 40 minutos con el grosor de referencia. Comprueba que los bordes estén firmes y el centro tiemble ligeramente, sin verse líquido. Apaga el horno y deja la puerta entreabierta 20 minutos."
+      ],
+      [
+        "Enfriar y cortar",
+        "Deja templar, refrigera toda la noche y corta en {{servings}} bocados de tamaño parecido. Mantenlos fríos hasta el baño."
+      ],
+      [
+        "Bañar en chocolate",
+        "Funde {{ingredient:8}} de chocolate en tandas de 15 segundos en el microondas, removiendo entre cada tanda. Baña los bocados con un tenedor, escurre el exceso y déjalos sobre papel de horno en la nevera hasta que la cobertura endurezca."
+      ]
+    ],
+    "note": "Adaptación del reel. Usa yogur natural sin azúcar, normal o ligero. Si el ligero suelta suero, escúrrelo y pésalo después. Contiene leche, huevo y gluten con galletas convencionales. Pendiente de prueba en cocina."
+  },
+  {
     "id": "pancakes-tres-grosores",
     "title": "Pancakes en sartén: tres grosores",
     "category": "sarten",

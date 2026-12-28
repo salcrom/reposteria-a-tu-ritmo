@@ -14,6 +14,11 @@ export const RECIPES=[
     "origin": "Receta propia",
     "emoji": "🍰",
     "desc": "Tarta horneada de mascarpone y vainilla sobre una base de galleta.",
+    "photo": {
+      "src": "cheesecake-mascarpone.jpg",
+      "alt": "Cheesecake de mascarpone con una porción cortada que muestra el relleno cremoso y la base de galleta.",
+      "caption": "Imagen ilustrativa generada a partir de la receta."
+    },
     "ingredientGroups": [
       {
         "title": "Base de galleta",

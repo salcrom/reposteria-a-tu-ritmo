@@ -6,6 +6,11 @@ export default {
   priority:"new", migration:"complete", status:"pendiente de prueba",
   origin:"Receta propia", emoji:"🍰",
   desc:"Tarta horneada de mascarpone y vainilla sobre una base de galleta.",
+  photo:{
+    src:"cheesecake-mascarpone.jpg",
+    alt:"Cheesecake de mascarpone con una porción cortada que muestra el relleno cremoso y la base de galleta.",
+    caption:"Imagen ilustrativa generada a partir de la receta."
+  },
   ingredientGroups:[{title:"Base de galleta",start:0},{title:"Relleno de mascarpone",start:2}],
   ingredients:[
     [150,"g","galletas María o digestive"],[60,"g","mantequilla fundida"],

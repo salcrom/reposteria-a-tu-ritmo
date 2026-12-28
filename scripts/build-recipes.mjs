@@ -1,6 +1,7 @@
 import {mkdir, writeFile} from "node:fs/promises";
 import {fileURLToPath, pathToFileURL} from "node:url";
 import path from "node:path";
+import cheesecakeMascarpone from "./cheesecake-mascarpone.mjs";
 import bocadosCheesecake from "./bocados-cheesecake.mjs";
 import tartaYogurGriego from "./tarta-yogur-griego.mjs";
 import gingerbreadLatteCake from "./gingerbread-latte-cake.mjs";
@@ -186,7 +187,7 @@ const cheesecakes = [
   note:note+" Receta propia pendiente de prueba en cocina."
 }));
 
-const newRecipes=[...bocadosCheesecake,pancakesTresGrosores,tartaYogurGriego,gingerbreadLatteCake,...cheesecakes,...pending];
+const newRecipes=[cheesecakeMascarpone,...bocadosCheesecake,pancakesTresGrosores,tartaYogurGriego,gingerbreadLatteCake,...cheesecakes,...pending];
 const recipes=[...newRecipes,...migrated,...provisional].filter(r=>r.id!=="bunuelos-nata");
 await mkdir(path.join(root,"dist"),{recursive:true});
 await writeFile(path.join(root,"dist/recipes.js"),`export const RECIPES=${JSON.stringify(recipes,null,2)};\n`);

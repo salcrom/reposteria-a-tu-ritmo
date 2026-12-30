@@ -1,4 +1,4 @@
-export default {
+const flan = {
   id:"flan-rapido-en-taza",
   title:"Flan rápido en taza, sin horno",
   category:"flanes",method:"baño María",difficulty:"fácil",base:1,
@@ -6,7 +6,7 @@ export default {
   priority:"new",migration:"complete",status:"pendiente de prueba",
   origin:"Instagram",author:"@kai.cooks.well",emoji:"🍮",
   source:"https://www.instagram.com/kai.cooks.well/reel/DhfBqS9te0U/",
-  desc:"Flan individual de huevo y leche, endulzado con miel y cocido en un cazo.",
+  desc:"Flan individual de huevo con leche o nata, endulzado con miel y cocido en un cazo.",
   ingredients:[
     [1,"ud","huevo"],[120,"ml","leche"],[1,"cda","miel"],[1,"pizca","canela molida"],
     ["al gusto","","sirope de arce para servir"]
@@ -19,3 +19,19 @@ export default {
   ],
   note:"Adaptada del texto del reel. En la vitrocerámica del propietario necesitó al menos 20 minutos. El tiempo puede variar según la potencia y el recipiente. Los 120 ml equivalen aproximadamente a media taza. Instagram etiqueta el vídeo como contenido de IA. Contiene huevo y leche."
 };
+
+flan.variantLabel = "Lácteo";
+flan.variants = [
+  {title:"Con leche",desc:"Flan del reel, con leche.",time:flan.time,ingredients:flan.ingredients,steps:flan.steps},
+  {
+    title:"Con nata",
+    desc:"Para un flan más untuoso, usa nata líquida sin montar. Variante pendiente de prueba.",
+    time:flan.time,
+    ingredients:flan.ingredients.map((item,index)=>index===1 ? [120,"ml","nata líquida sin montar"] : item),
+    steps:flan.steps.map(([title,body],index)=>[
+      title,index===0 ? body.replace("de leche","de nata líquida sin montar") : body
+    ])
+  }
+];
+
+export default flan;
